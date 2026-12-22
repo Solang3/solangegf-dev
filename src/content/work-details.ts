@@ -70,7 +70,7 @@ export const workDetails: Record<string, WorkDetail> = {
 
   "skala-ecommerce": {
     intro:
-      "Skala is the agency I started to take what I learned running my own store and building Desde EZE to other online shops, as a monthly service instead of a pile of recommendations.",
+      "Skala is the agency I started to take what I learned running my own store to other online shops, as a monthly service instead of a pile of recommendations.",
     sections: [
       {
         heading: "1. The offer",
@@ -99,13 +99,7 @@ export const workDetails: Record<string, WorkDetail> = {
         ],
       },
       {
-        heading: "3. The proof",
-        body: [
-          "The site shows Desde EZE as a live example of the engine in production, publishing every day on Instagram from its own data. Prospective clients can see the result, not just a promise.",
-        ],
-      },
-      {
-        heading: "4. The site itself",
+        heading: "3. The site itself",
         body: [
           "Built with Next.js 15, React 19, TypeScript and Tailwind, with SEO set up from the start: generated sitemap, canonical URLs, Open Graph images and JSON-LD for the organisation. Preview deployments are kept out of the index.",
           "The main funnel is a diagnosis request form that posts to a webhook (Google Sheets, Zapier or Make), measured with a generate_lead event in GA4, along with clicks to WhatsApp, Instagram and email. The www domain is canonical and the Vercel domain redirects to it.",

@@ -50,7 +50,7 @@ export const caseStudies: CaseStudy[] = [
     image: { src: "/work/skala-ecommerce.png", alt: "Skala Ecommerce home page: “Tu ecommerce ya vende. Ahora hagámoslo escalar.”", width: 1440, height: 900 },
     overview: [
       "Skala is the agency I started for online stores that already sell and want to delegate growth: SEO, analytics, content creation, automatic content, engagement and promotion tracking — done by us, not just advised.",
-      "It packages what I learned running my own store and building Desde EZE into services other shops can hire. The flagship is Automatic Content: connect a catalog (Tiendanube, WooCommerce, Shopify, Mercado Libre or a spreadsheet) and posts, stories and reels get designed and published on their own, triggered by new products, price drops, low stock and key dates like Hot Sale and Black Friday.",
+      "It packages what I learned running my own store into services other shops can hire. The flagship is Automatic Content: connect a catalog (Tiendanube, WooCommerce, Shopify, Mercado Libre or a spreadsheet) and posts, stories and reels get designed and published on their own, triggered by new products, price drops, low stock and key dates like Hot Sale and Black Friday.",
       "The site itself is Next.js 15 + React 19 + TypeScript + Tailwind, with a diagnosis-request funnel, GA4 lead tracking, Search Console, a generated sitemap, Open Graph images and JSON-LD for SEO.",
     ],
     highlights: [
