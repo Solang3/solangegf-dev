@@ -62,24 +62,6 @@ const projects: Project[] = [
   },
   {
     index: "03",
-    slug: "desde-eze",
-    title: "Desde EZE",
-    tagline: {
-      en: "Flight deals that find, write and publish themselves.",
-      es: "Ofertas de vuelos que se buscan, se escriben y se publican solas.",
-    },
-    description: {
-      en: "Scans 60+ destinations every day, saves each deal to Drive and the landing updates itself. From the same data, GitHub Actions publish posts, stories and Remotion-rendered reels to Instagram. GA4 events, Consent Mode and a double opt-in newsletter. Next.js 16.",
-      es: "Revisa más de 60 destinos por día, guarda cada oferta en Drive y la landing se actualiza sola. Con los mismos datos, GitHub Actions publica posts, historias y reels renderizados con Remotion en Instagram. Eventos GA4, Consent Mode y newsletter con doble opt-in. Next.js 16.",
-    },
-    years: "2026 — now",
-    status: "ACTIVE",
-    tags: ["Next.js 16", "automation", "Instagram API", "Remotion", "GA4"],
-    href: "https://www.desdeeze.com",
-    hrefLabel: "desdeeze.com",
-  },
-  {
-    index: "04",
     slug: "mercado-de-semillas",
     title: "Mercado de Semillas",
     tagline: {
@@ -97,7 +79,7 @@ const projects: Project[] = [
     hrefLabel: "mercadodesemillas.com",
   },
   {
-    index: "05",
+    index: "04",
     slug: "cadiz-energias",
     title: "Cadiz Energías Renovables",
     tagline: {
