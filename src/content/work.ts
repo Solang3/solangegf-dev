@@ -50,7 +50,7 @@ export const caseStudies: CaseStudy[] = [
     image: { src: "/work/skala-ecommerce.png", alt: "Skala Ecommerce home page: “Tu ecommerce ya vende. Ahora hagámoslo escalar.”", width: 1440, height: 900 },
     overview: [
       "Skala is the agency I started for online stores that already sell and want to delegate growth: SEO, analytics, content creation, automatic content, engagement and promotion tracking — done by us, not just advised.",
-      "It packages what I learned running my own store and building Desde EZE into services other shops can hire. The flagship is Automatic Content: connect a catalog (Tiendanube, WooCommerce, Shopify, Mercado Libre or a spreadsheet) and posts, stories and reels get designed and published on their own, triggered by new products, price drops, low stock and key dates like Hot Sale and Black Friday.",
+      "It packages what I learned running my own store into services other shops can hire. The flagship is Automatic Content: connect a catalog (Tiendanube, WooCommerce, Shopify, Mercado Libre or a spreadsheet) and posts, stories and reels get designed and published on their own, triggered by new products, price drops, low stock and key dates like Hot Sale and Black Friday.",
       "The site itself is Next.js 15 + React 19 + TypeScript + Tailwind, with a diagnosis-request funnel, GA4 lead tracking, Search Console, a generated sitemap, Open Graph images and JSON-LD for SEO.",
     ],
     highlights: [
@@ -61,33 +61,8 @@ export const caseStudies: CaseStudy[] = [
     stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind", "GA4", "Search Console"],
   },
   {
-    slug: "desde-eze",
-    index: "03",
-    title: "Desde EZE",
-    tagline: "Flight deals that find, write and publish themselves.",
-    status: "ACTIVE",
-    years: "2026 — now",
-    role: "Solo — product, automation & build",
-    liveUrl: "https://www.desdeeze.com",
-    liveLabel: "desdeeze.com",
-    image: { src: "/work/desde-eze.png", alt: "Desde EZE landing with a full-screen featured flight deal", width: 1440, height: 900 },
-    overview: [
-      "A flight-deals site for Argentina. Every day, before sunrise, my own tools scan 60+ destinations from Buenos Aires, Córdoba, Mendoza, Rosario, Salta, Tucumán and Neuquén, filter by schedules, layovers, travel time and real price, and flag the ones worth publishing.",
-      "Publishing is automated end to end. Saving a deal writes a Markdown file to Google Drive, and the Netflix-style landing (Next.js 16 + React 19) picks it up through ISR with no CMS and no database for the content. From the same source, scheduled GitHub Actions publish posts, stories and reels to Instagram through the official API, with the reels rendered by Remotion and the access token renewing itself weekly.",
-      "On top of that: a newsletter with double opt-in (Brevo + a consent log in Google Sheets), per-airport landing pages, an interactive world map, destination guides, eSIM and affiliate links through Travelpayouts.",
-      "It is also the testing ground for analytics: GA4 custom events (view_offer, click_flight, click_hotel, generate_lead), UTM-tagged campaigns, Consent Mode that behaves differently in the EU and Argentina, and a privacy page aligned with Argentine law 25.326.",
-    ],
-    highlights: [
-      "Content automation: Drive → landing → Instagram posts, stories and reels, with no manual steps.",
-      "Programmatic video: reels rendered with Remotion from the same offer data.",
-      "Analytics and consent: GA4 events, UTMs, Consent Mode, double opt-in newsletter.",
-      "The engine behind Skala's Automatic Content service.",
-    ],
-    stack: ["Next.js 16", "React 19", "Remotion", "Instagram API", "GitHub Actions", "Google Drive API", "Brevo", "GA4"],
-  },
-  {
     slug: "mercado-de-semillas",
-    index: "04",
+    index: "03",
     title: "Mercado de Semillas",
     tagline: "My own cannabis-seed e-commerce — germination to consumption.",
     status: "ACTIVE",
@@ -111,7 +86,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "cadiz-energias",
-    index: "05",
+    index: "04",
     title: "Cadiz Energías Renovables",
     tagline: "A B2B wholesale platform for solar energy.",
     status: "IN PROGRESS",
